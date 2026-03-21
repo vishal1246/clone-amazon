@@ -23,6 +23,7 @@ public class SecurityConfig {
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/users/register").permitAll()
+                        .requestMatchers("/api/users/login").permitAll() // UNLOCK THIS DOOR
                         .requestMatchers("/error").permitAll()
                         .anyRequest().authenticated()
                 );
