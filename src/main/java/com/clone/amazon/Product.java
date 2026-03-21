@@ -26,5 +26,9 @@ public class Product extends BaseEntity {
     // FIX: Solves the inventory bottleneck. 
     // Hibernate automatically increments this on every update.
     @Version 
-    private Long version; 
+    private Long version;
+
+    private String category;
+
+    private String imageUrl;
 }
